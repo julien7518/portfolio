@@ -156,8 +156,8 @@ export default async function ProjectPage({
                 <div className="col-span-2 flex flex-wrap gap-3 border-t border-border pt-6 md:block md:space-y-3 md:space-x-3">
                   {project.live ? (
                     <LinkButton
-                      labelFull="Visit live"
-                      labelShort="Live"
+                      labelFull="Visit site"
+                      labelShort="Site"
                       link={project.live}
                       target="_blank"
                       icon={ArrowUpRight}

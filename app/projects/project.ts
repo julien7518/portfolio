@@ -5,6 +5,7 @@ type category =
   | "UI/UX"
   | "SaaS"
   | "Python"
+  | "Native"
   | "Swift"
   | "React"
   | "Next.js"
@@ -114,6 +115,28 @@ export const selectedProjects: ProjectType[] = [
     ],
   },
   {
+    name: "WallSwitch",
+    subtitle: "A native macOS app that switches wallpapers with appearance",
+    description:
+      "A lightweight menu bar app that automatically changes your wallpaper when macOS switches between Light and Dark Mode.",
+    date: "Dec 2026",
+    role: "Solo build — native macOS app",
+    stack: ["Swift", "SwiftUI", "macOS"],
+    long_description: [
+      "WallSwitch is a small native macOS app that gives Light Mode and Dark Mode their own wallpapers. It detects the current macOS appearance and switches to the matching image automatically, keeping the desktop in sync with the system.",
+      "The project focuses on doing one thing well: a minimal interface, low resource usage and a straightforward native experience. It is built with Swift and SwiftUI and distributed as a DMG, with releases automated through GitHub Actions.",
+    ],
+    live: "https://julien7518.github.io/WallSwitch/",
+    imageAlt: "WallSwitch macOS app interface in English",
+    imageSrc: "/wallswitch/app-english.png",
+    gallery: ["/wallswitch/app-english.png"],
+    galleryAlts: ["WallSwitch application interface in English"],
+    link: "/projects/wallswitch",
+    github: "https://github.com/julien7518/WallSwitch",
+    categories: ["Swift", "UI/UX", "Native"],
+    featured: true,
+  },
+  {
     name: "Quinvo",
     subtitle: "Simplified invoicing interface for French entrepreneurs",
     description:
@@ -164,7 +187,6 @@ export const selectedProjects: ProjectType[] = [
   },
   {
     name: "kaumite",
-    featured: true,
     subtitle:
       "Generate Git commit messages locally with Apple Foundation Models",
     description:
@@ -178,7 +200,7 @@ export const selectedProjects: ProjectType[] = [
     ],
     link: "/projects/kaumite",
     github: "https://github.com/julien7518/kaumite",
-    categories: ["Swift"],
+    categories: ["Swift", "Native"],
     imageSrc: "/kaumite/example.png",
     imageAlt: "Terminal interface of kaumite",
     gallery: ["/kaumite/commands.png", "/kaumite/example.png"],
@@ -276,7 +298,8 @@ export const portfolioProjects: ProjectType[] = [
     github: "https://github.com/julien7518/elsa-fernandes",
     categories: ["React", "Next.js", "UI/UX"],
     imageSrc: "/elsa-fernandes/home.png",
-    imageAlt: "Elsa Fernandes wedding photography homepage framed by film strips",
+    imageAlt:
+      "Elsa Fernandes wedding photography homepage framed by film strips",
     gallery: [
       "/elsa-fernandes/home.png",
       "/elsa-fernandes/gallery.png",
@@ -454,9 +477,12 @@ export const littleProjects: ProjectType[] = [
     live: "https://tempestra-pdf.vercel.app",
     categories: ["React", "Next.js"],
     imageSrc: "/tempestra/forecast-preview.png",
-    imageAlt: "Tempestra weather forecast preview with portrait and landscape options",
+    imageAlt:
+      "Tempestra weather forecast preview with portrait and landscape options",
     gallery: ["/tempestra/forecast-preview.png"],
-    galleryAlts: ["Tempestra weather forecast preview with portrait and landscape options"],
+    galleryAlts: [
+      "Tempestra weather forecast preview with portrait and landscape options",
+    ],
   },
   {
     name: "BeloteScore",
@@ -476,7 +502,9 @@ export const littleProjects: ProjectType[] = [
     imageSrc: "/belote-score/score-calculator.png",
     imageAlt: "Belote score calculator with contract and team score controls",
     gallery: ["/belote-score/score-calculator.png"],
-    galleryAlts: ["Belote score calculator with contract and team score controls"],
+    galleryAlts: [
+      "Belote score calculator with contract and team score controls",
+    ],
   },
 ]
 
